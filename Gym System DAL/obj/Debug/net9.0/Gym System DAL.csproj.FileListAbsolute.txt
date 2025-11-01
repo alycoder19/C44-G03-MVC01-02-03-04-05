@@ -1,0 +1,14 @@
+G:\courses\.net\.net MVC\Gym System\Gym System DAL\obj\Debug\net9.0\Gym System DAL.csproj.AssemblyReference.cache
+G:\courses\.net\.net MVC\Gym System\Gym System DAL\obj\Debug\net9.0\Gym System DAL.GeneratedMSBuildEditorConfig.editorconfig
+G:\courses\.net\.net MVC\Gym System\Gym System DAL\obj\Debug\net9.0\Gym System DAL.AssemblyInfoInputs.cache
+G:\courses\.net\.net MVC\Gym System\Gym System DAL\obj\Debug\net9.0\Gym System DAL.AssemblyInfo.cs
+G:\courses\.net\.net MVC\Gym System\Gym System DAL\obj\Debug\net9.0\Gym System DAL.csproj.CoreCompileInputs.cache
+G:\courses\.net\.net MVC\Gym System\Gym System DAL\bin\Debug\net9.0\Gym System DAL.deps.json
+G:\courses\.net\.net MVC\Gym System\Gym System DAL\bin\Debug\net9.0\Gym System DAL.dll
+G:\courses\.net\.net MVC\Gym System\Gym System DAL\bin\Debug\net9.0\Gym System DAL.pdb
+G:\courses\.net\.net MVC\Gym System\Gym System DAL\obj\Debug\net9.0\Gym System DAL.dll
+G:\courses\.net\.net MVC\Gym System\Gym System DAL\obj\Debug\net9.0\refint\Gym System DAL.dll
+G:\courses\.net\.net MVC\Gym System\Gym System DAL\obj\Debug\net9.0\Gym System DAL.pdb
+G:\courses\.net\.net MVC\Gym System\Gym System DAL\obj\Debug\net9.0\ref\Gym System DAL.dll
+G:\courses\.net\.net MVC\Gym System\Gym System DAL\bin\Debug\net9.0\Gym System DAL.runtimeconfig.json
+G:\courses\.net\.net MVC\Gym System\Gym System DAL\obj\Debug\net9.0\Gym System DAL.genruntimeconfig.cache

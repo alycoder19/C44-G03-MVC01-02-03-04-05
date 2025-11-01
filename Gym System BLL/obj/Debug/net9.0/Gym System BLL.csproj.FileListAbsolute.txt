@@ -1,0 +1,15 @@
+G:\courses\.net\.net MVC\Gym System\Gym System BLL\obj\Debug\net9.0\Gym System BLL.csproj.AssemblyReference.cache
+G:\courses\.net\.net MVC\Gym System\Gym System BLL\obj\Debug\net9.0\Gym System BLL.GeneratedMSBuildEditorConfig.editorconfig
+G:\courses\.net\.net MVC\Gym System\Gym System BLL\obj\Debug\net9.0\Gym System BLL.AssemblyInfoInputs.cache
+G:\courses\.net\.net MVC\Gym System\Gym System BLL\obj\Debug\net9.0\Gym System BLL.AssemblyInfo.cs
+G:\courses\.net\.net MVC\Gym System\Gym System BLL\obj\Debug\net9.0\Gym System BLL.csproj.CoreCompileInputs.cache
+G:\courses\.net\.net MVC\Gym System\Gym System BLL\bin\Debug\net9.0\Gym System BLL.deps.json
+G:\courses\.net\.net MVC\Gym System\Gym System BLL\bin\Debug\net9.0\Gym System BLL.dll
+G:\courses\.net\.net MVC\Gym System\Gym System BLL\bin\Debug\net9.0\Gym System BLL.pdb
+G:\courses\.net\.net MVC\Gym System\Gym System BLL\bin\Debug\net9.0\Gym System DAL.dll
+G:\courses\.net\.net MVC\Gym System\Gym System BLL\bin\Debug\net9.0\Gym System DAL.pdb
+G:\courses\.net\.net MVC\Gym System\Gym System BLL\obj\Debug\net9.0\Gym Syst.620C73DB.Up2Date
+G:\courses\.net\.net MVC\Gym System\Gym System BLL\obj\Debug\net9.0\Gym System BLL.dll
+G:\courses\.net\.net MVC\Gym System\Gym System BLL\obj\Debug\net9.0\refint\Gym System BLL.dll
+G:\courses\.net\.net MVC\Gym System\Gym System BLL\obj\Debug\net9.0\Gym System BLL.pdb
+G:\courses\.net\.net MVC\Gym System\Gym System BLL\obj\Debug\net9.0\ref\Gym System BLL.dll
